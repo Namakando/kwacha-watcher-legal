@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kwacha Watcher</title>
+  <meta name="description" content="Privacy Policy for the Kwacha Watcher Android portfolio tracker app." />
+  <style>
+    :root {
+      --bg: #0D0A08;
+      --surface: #181410;
+      --surface-elevated: #211B15;
+      --border: rgba(255, 255, 255, 0.09);
+      --gold-border: rgba(229, 193, 88, 0.34);
+      --text: #FBF7F0;
+      --text-secondary: #BBA995;
+      --text-muted: #80705E;
+      --accent: #F97316;
+      --emerald-soft: #34D399;
+      --emerald-bg: rgba(52, 211, 153, 0.10);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F5F8F7;
+        --surface: #FFFFFF;
+        --surface-elevated: #EAF0EE;
+        --border: rgba(15, 23, 20, 0.09);
+        --gold-border: rgba(196, 154, 44, 0.35);
+        --text: #0F1714;
+        --text-secondary: #4B5B55;
+        --text-muted: #7B8B85;
+        --accent: #EA580C;
+        --emerald-soft: #059669;
+        --emerald-bg: #ECFDF5;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: #080605;
+      border: 1px solid var(--gold-border);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 14px;
+      color: #E5C158;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -0.2px;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    nav a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    nav a.active {
+      color: #0B0907;
+      background: var(--accent);
+      border-color: transparent;
+    }
+
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      letter-spacing: -0.6px;
+      margin: 0 0 8px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .callout {
+      background: var(--emerald-bg);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+      font-size: 14px;
+    }
+
+    .callout strong {
+      color: var(--emerald-soft);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 17px;
+      margin: 0 0 10px;
+      letter-spacing: -0.2px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+
+    strong { color: var(--text); }
+
+    a { color: var(--emerald-soft); }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="index.html" class="brand">
+        <div class="brand-mark">KW</div>
+        <div>
+          <div class="brand-title">Kwacha Watcher</div>
+          <div class="brand-sub">LuSE Portfolio Tracker</div>
+        </div>
+      </a>
+      <nav aria-label="Legal navigation">
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">User Agreement</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>App:</strong> Kwacha Watcher (Android) &nbsp;&middot;&nbsp;
+        <strong>Version:</strong> 3.0.0 &nbsp;&middot;&nbsp;
+        <strong>Effective Date:</strong> December 30, 2026
+      </div>
+
+      <div class="callout">
+        <strong>Privacy-First Summary:</strong> Kwacha Watcher is built as an offline-first portfolio tracker. Your portfolios, buy and sell trades, dividends, investment goals, notes, and currency settings are encrypted and stored <strong>locally on your device</strong>. We do not operate a remote server for your financial records, we do not sell user data, and we do not include advertising or tracking SDKs.
+      </div>
+
+      <section>
+        <h2>1. Information Stored on Your Device</h2>
+        <p>When you use Kwacha Watcher, you manually enter or import portfolio information such as portfolio names, stock tickers, share quantities, buy and sell trade dates, execution prices, commissions, dividend payouts, investment goals, and personal notes.</p>
+        <ul>
+          <li><strong>Encrypted Local-Only Storage:</strong> All financial portfolio records are encrypted at rest on your Android device (using hardware-backed AES-256-GCM encryption via Android Keystore) and are excluded from automated Android cloud and device-transfer backups.</li>
+          <li><strong>No Developer Access:</strong> The developer of Kwacha Watcher cannot view, access, recover, or sell your locally stored portfolio records.</li>
+          <li><strong>Biometric &amp; Device Lock:</strong> If you enable App Lock, biometric or device PIN verification is handled entirely by the Android operating system. Kwacha Watcher never accesses or stores your biometric templates or device passcode.</li>
+          <li><strong>CSV Import &amp; Export:</strong> When you export or import a CSV file, the file is saved to or read from the location you choose using Android's system file picker. Exported CSV files are unencrypted spreadsheets under your sole control.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Network Requests &amp; Optional Market Data</h2>
+        <p>Kwacha Watcher works offline for all core portfolio record-keeping. When you explicitly choose to refresh public market information (such as tapping <strong>Fetch Live Prices</strong> or requesting a live <strong>USD/ZMW exchange rate</strong>), the app sends a standard HTTPS request from your device to publicly available third-party market data or foreign exchange rate sources.</p>
+        <ul>
+          <li>No personal portfolio holdings, trade history, goals, or account balances are transmitted in these requests.</li>
+          <li>All network requests enforce strict HTTPS transport and never use unencrypted HTTP connections.</li>
+          <li>As with any standard internet request, external servers may receive routine technical connection metadata (such as your IP address and request timestamp) governed by those external providers' own policies.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Payments &amp; Optional Future Upgrades</h2>
+        <p>Kwacha Watcher v3.0.0 is currently free to use with no in-app purchases. If optional paid upgrades or subscriptions are introduced in future versions, payments will be processed exclusively through <strong>Google Play Billing</strong>. We do not collect, view, or store payment card numbers, bank details, or mobile money credentials. Google's handling of payment data is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+      </section>
+
+      <section>
+        <h2>4. Data Sharing &amp; Analytics</h2>
+        <p>We do not sell, rent, or trade personal data to third parties. Kwacha Watcher contains no third-party advertising networks and no cross-app behavioral tracking or analytics SDKs. If distributed via Google Play, Google Play may provide aggregated, anonymized crash and installation diagnostics through Google Play Console in accordance with your Android device settings.</p>
+      </section>
+
+      <section>
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>Because your financial data resides solely on your device, you maintain full control over retention and deletion at all times:</p>
+        <ul>
+          <li>You can edit or delete individual trades, dividends, goals, sample demo data, or entire portfolios inside the app at any time.</li>
+          <li>You can permanently erase all app data by clearing Kwacha Watcher's storage in Android Settings or uninstalling the app.</li>
+          <li>If you submit a support inquiry or issue report via our public support page, any information you voluntarily provide is governed by that platform's policies and retained only as needed to respond.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Your Rights Under Zambia's Data Protection Act, 2021</h2>
+        <p>For users in the Republic of Zambia, the <strong>Data Protection Act No. 3 of 2021</strong> grants rights regarding personal data processed by a data controller, including the right to be informed, to access personal data, to request rectification or erasure, and to object to processing.</p>
+        <p>While Kwacha Watcher does not collect or store your portfolio records on remote servers, you may reach out regarding any privacy question through our support channel below. You also have the right to lodge a complaint with the Office of the Data Protection Commissioner in Zambia.</p>
+      </section>
+
+      <section>
+        <h2>7. Children's Privacy</h2>
+        <p>Kwacha Watcher is a financial portfolio tracking tool intended for adults and is not directed to individuals under the age of 18. We do not knowingly collect personal information from children.</p>
+      </section>
+
+      <section>
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy if new capabilities are added (such as optional user-controlled cloud sync). Any material updates will be posted on this page with a revised Effective Date before taking effect.</p>
+      </section>
+
+      <section>
+        <h2>9. Support &amp; Inquiries</h2>
+        <p>For privacy questions, security disclosures, or support requests regarding Kwacha Watcher, please open an issue on the public support portal:</p>
+        <p>
+          <strong>Kwacha Watcher Support</strong><br />
+          Portal: <a href="https://github.com/Namakando/kwacha-watcher-legal/issues" target="_blank" rel="noopener noreferrer">github.com/Namakando/kwacha-watcher-legal/issues</a><br />
+          Location: Lusaka, Zambia
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Kwacha Watcher. All rights reserved.</span>
+      <span><a href="terms.html">User Agreement</a></span>
+    </footer>
+  </div>
+</body>
+</html>

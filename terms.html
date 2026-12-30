@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Agreement — Kwacha Watcher</title>
+  <meta name="description" content="User Agreement (Terms of Use) and Financial Disclaimer for the Kwacha Watcher Android portfolio tracker app." />
+  <style>
+    :root {
+      --bg: #0D0A08;
+      --surface: #181410;
+      --border: rgba(255, 255, 255, 0.09);
+      --gold-border: rgba(229, 193, 88, 0.34);
+      --text: #FBF7F0;
+      --text-secondary: #BBA995;
+      --text-muted: #80705E;
+      --accent: #F97316;
+      --emerald-soft: #34D399;
+      --amber: #FBBF24;
+      --amber-bg: rgba(251, 191, 36, 0.10);
+      --amber-border: rgba(251, 191, 36, 0.28);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F5F8F7;
+        --surface: #FFFFFF;
+        --border: rgba(15, 23, 20, 0.09);
+        --gold-border: rgba(196, 154, 44, 0.35);
+        --text: #0F1714;
+        --text-secondary: #4B5B55;
+        --text-muted: #7B8B85;
+        --accent: #EA580C;
+        --emerald-soft: #059669;
+        --amber: #B45309;
+        --amber-bg: #FFFBEB;
+        --amber-border: rgba(180, 83, 9, 0.25);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: #080605;
+      border: 1px solid var(--gold-border);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 14px;
+      color: #E5C158;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -0.2px;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    nav a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    nav a.active {
+      color: #0B0907;
+      background: var(--accent);
+      border-color: transparent;
+    }
+
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      letter-spacing: -0.6px;
+      margin: 0 0 8px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .warning-box {
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+      font-size: 14px;
+    }
+
+    .warning-box strong {
+      color: var(--amber);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 17px;
+      margin: 0 0 10px;
+      letter-spacing: -0.2px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+
+    strong { color: var(--text); }
+
+    a { color: var(--emerald-soft); }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="index.html" class="brand">
+        <div class="brand-mark">KW</div>
+        <div>
+          <div class="brand-title">Kwacha Watcher</div>
+          <div class="brand-sub">LuSE Portfolio Tracker</div>
+        </div>
+      </a>
+      <nav aria-label="Legal navigation">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html" class="active">User Agreement</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>User Agreement</h1>
+      <div class="meta">
+        <strong>App:</strong> Kwacha Watcher (Android) &nbsp;&middot;&nbsp;
+        <strong>Version:</strong> 3.0.0 &nbsp;&middot;&nbsp;
+        <strong>Effective Date:</strong> December 30, 2026
+      </div>
+
+      <div class="warning-box">
+        <strong>Important Financial Disclaimer:</strong> Kwacha Watcher is a personal record-keeping and visualization tool only. It is <strong>not</strong> a licensed stockbroker, dealer, financial advisor, or investment platform, and nothing in the app constitutes financial, investment, tax, or legal advice.
+      </div>
+
+      <section>
+        <h2>1. Acceptance of Agreement</h2>
+        <p>By downloading, installing, or using <strong>Kwacha Watcher</strong> ("the App"), you agree to be bound by this User Agreement (Terms of Use) and our <a href="privacy.html">Privacy Policy</a>. If you do not agree to these terms, do not use the App.</p>
+      </section>
+
+      <section>
+        <h2>2. Purpose &amp; Not Investment Advice</h2>
+        <p>Kwacha Watcher is designed solely to help individual investors record, organize, and visualize their personal Lusaka Securities Exchange (LuSE) holdings, buy and sell trades, dividends, and investment goals.</p>
+        <ul>
+          <li>Kwacha Watcher and its developer are not affiliated with, endorsed by, or acting on behalf of the Lusaka Securities Exchange (LuSE), the Securities and Exchange Commission (SEC) of Zambia, or any brokerage firm.</li>
+          <li>The App does not execute orders, hold client funds, or provide buy, sell, or hold recommendations.</li>
+          <li>You are solely responsible for your own investment decisions and should consult a licensed financial advisor or stockbroker before making investment or tax decisions.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Market Data, Currency Conversion &amp; Calculation Accuracy</h2>
+        <p>Optional stock price updates and foreign exchange rates (for USD-denominated counters such as REIZ) are retrieved on demand from publicly available third-party sources on an "as-available" basis.</p>
+        <ul>
+          <li>Market prices and exchange rates may be delayed, incomplete, or temporarily unavailable if external sources experience changes or downtime.</li>
+          <li>Portfolio valuations, weighted average cost basis, realized profit/loss on sales, commission estimates, currency conversions (ZMW and USD), dividend totals, and goal progress depend on the accuracy of your manual or imported entries and may not automatically reflect complex corporate actions (such as stock splits, bonus issues, rights issues, or withholding tax adjustments).</li>
+          <li>Always verify official valuations, contract notes, and dividend statements directly with your licensed broker or the LuSE Central Securities Depository (CSD).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Local Data &amp; Your Backup Responsibility</h2>
+        <p>Kwacha Watcher encrypts and stores your portfolio records exclusively on your Android device, with automated cloud backups disabled for your privacy. Because we do not maintain remote copies of your data, <strong>you are solely responsible for backing up your records</strong> (for example, using the App's CSV export feature) before uninstalling the App, clearing app storage, resetting your phone, or switching devices. We are not responsible for any loss of locally stored data.</p>
+      </section>
+
+      <section>
+        <h2>5. License &amp; Acceptable Use</h2>
+        <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use Kwacha Watcher on compatible Android devices for personal, non-commercial portfolio tracking. You agree not to redistribute, resell, or misuse the App or its on-demand data-fetching functionality.</p>
+      </section>
+
+      <section>
+        <h2>6. Optional Paid Features &amp; Refunds</h2>
+        <p>Kwacha Watcher v3.0.0 is free to use. If optional one-time purchases or subscriptions are offered in future releases via <strong>Google Play Billing</strong>, all pricing, renewals, cancellations, and refund requests will be handled through Google Play and subject to Google Play's billing and refund policies.</p>
+      </section>
+
+      <section>
+        <h2>7. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+        <p>The App is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, or uninterrupted accuracy.</p>
+        <p>To the maximum extent permitted by applicable law, the developer of Kwacha Watcher shall not be liable for any direct, indirect, incidental, special, or consequential damages—including trading losses, lost profits, tax penalties, or data loss—arising from your use of, or inability to use, Kwacha Watcher.</p>
+      </section>
+
+      <section>
+        <h2>8. Governing Law</h2>
+        <p>This User Agreement is governed by and construed in accordance with the laws of the <strong>Republic of Zambia</strong>, without regard to conflict-of-law principles.</p>
+      </section>
+
+      <section>
+        <h2>9. Changes &amp; Support</h2>
+        <p>We may update this User Agreement from time to time by posting a revised version on this page with an updated Effective Date. Continued use of the App after changes take effect constitutes acceptance of the revised agreement.</p>
+        <p>
+          Questions or feedback? Visit
+          <a href="https://github.com/Namakando/kwacha-watcher-legal/issues" target="_blank" rel="noopener noreferrer">github.com/Namakando/kwacha-watcher-legal/issues</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Kwacha Watcher. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>
